@@ -1,0 +1,59 @@
+{
+  "model": {
+    "family": "cnn_lstm",
+    "variant": "large",
+    "dropout": 0.1,
+    "d_model": 128,
+    "cnn_channels": 208,
+    "lstm_hidden": 256,
+    "lstm_layers": 3
+  },
+  "input": {
+    "window_frames": 25,
+    "sample_rate_hz": 30.0,
+    "num_taxels": 96,
+    "use_delta": false
+  },
+  "latent_dim": 128,
+  "loss": {
+    "task_weights": {
+      "contact_state": 1.0,
+      "contact_onset_flag": 1.0,
+      "contact_release_flag": 1.0,
+      "sensor_total_normal_force_n": 0.5,
+      "sensor_total_normal_force_rate_n_s": 1.0,
+      "cop_xy_m": 1.0,
+      "cop_velocity_xy_m_s": 1.0,
+      "active_taxel_count": 0.25,
+      "hard_support_area_m2": 0.25,
+      "soft_effective_support_area_m2": 1.0,
+      "patch_radius_m": 1.0,
+      "patch_eccentricity": 1.0,
+      "patch_orientation_sin2theta": 1.0,
+      "patch_orientation_cos2theta": 1.0,
+      "tactile_delta_energy_n2": 0.25,
+      "temporal_force_variance_n2": 0.25
+    },
+    "group_weights": {
+      "contact_event": 1.0,
+      "future_risk": 1.0,
+      "force": 0.5,
+      "spatial_location": 1.0,
+      "support": 0.5,
+      "patch_geometry": 1.0,
+      "temporal_statistics": 0.25
+    },
+    "pos_weights": {
+      "contact_onset_flag": 2.0,
+      "contact_release_flag": 2.0
+    }
+  },
+  "source_training_profile": "v4.1-small-decoder",
+  "model_id": "cnn_lstm_large",
+  "source_model": "CNN-LSTM Large",
+  "encoder_parameters": 1356240,
+  "best_epoch": 19,
+  "source_checkpoint_sha256": "9041aa93144541aa75b2582d4d0a356640cffb20cc395ac45dcb444ff2bb5695",
+  "weights_sha256": "262e28dea2dfe1a317055c7d6de93835a86e1b0fd20f37c76ed604f66b2150d0",
+  "normalizer_sha256": "1e29510a1559fbad9af813b6a9928f617e2e635880eb459863732bf13991a0a5"
+}

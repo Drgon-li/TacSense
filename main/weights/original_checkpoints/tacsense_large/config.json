@@ -1,0 +1,10 @@
+{
+  "model_id": "tacsense_large",
+  "source_model": "Dual Base",
+  "source_format": "v4.1-small-decoder",
+  "best_epoch": 31,
+  "source_checkpoint_sha256": "b30e80c08b28e3b6f037fcd4a8f8c6461d5c1311fe4d6fbbf6045fe990525525",
+  "tensor_count": 406,
+  "size_bytes": 6430256,
+  "sha256": "956cae8a39a24d1c292c9c3ddbc8f4e4abb19fc5c8b7a4374da49e6de79b18b2"
+}

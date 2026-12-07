@@ -1,0 +1,10 @@
+{
+  "model_id": "tacsense_small",
+  "source_model": "Dual Tiny",
+  "source_format": "v4.1-small-decoder",
+  "best_epoch": 12,
+  "source_checkpoint_sha256": "38b5bb6f0cad5deac3248e843e2e43a08d5cfad257c965af8a5255b05d56ba72",
+  "tensor_count": 406,
+  "size_bytes": 2416432,
+  "sha256": "884fccac0788d8efdd5f4e07a20b290c5f1566515c3c4faa109df66ea8100b6c"
+}

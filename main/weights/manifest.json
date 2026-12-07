@@ -1,0 +1,25 @@
+{
+  "format": "tacsense-v5-model-release-v1",
+  "original_model_states": {
+    "cnn_lstm_small": {
+      "tensors": 307,
+      "size_bytes": 2440152,
+      "sha256": "c0f885a6d2baaaf38f049484fb85b4b18edfe8d724cd1212e7397a263620a9d6"
+    },
+    "cnn_lstm_large": {
+      "tensors": 311,
+      "size_bytes": 6403008,
+      "sha256": "e6e4bee03979867f92f303c0331477c818e2157ce02f3b66dcbc433c13ac16b4"
+    },
+    "tacsense_small": {
+      "tensors": 406,
+      "size_bytes": 2416432,
+      "sha256": "884fccac0788d8efdd5f4e07a20b290c5f1566515c3c4faa109df66ea8100b6c"
+    },
+    "tacsense_large": {
+      "tensors": 406,
+      "size_bytes": 6430256,
+      "sha256": "956cae8a39a24d1c292c9c3ddbc8f4e4abb19fc5c8b7a4374da49e6de79b18b2"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model_id": "cnn_lstm_large",
+  "source_model": "CNN-LSTM Large",
+  "source_format": "v4.1-small-decoder",
+  "best_epoch": 19,
+  "source_checkpoint_sha256": "9041aa93144541aa75b2582d4d0a356640cffb20cc395ac45dcb444ff2bb5695",
+  "tensor_count": 311,
+  "size_bytes": 6403008,
+  "sha256": "e6e4bee03979867f92f303c0331477c818e2157ce02f3b66dcbc433c13ac16b4"
+}

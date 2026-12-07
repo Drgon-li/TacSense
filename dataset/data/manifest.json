@@ -1,0 +1,57 @@
+{
+  "format": "tacsense-v5-thin-v1",
+  "source_release": "v4.1 Thin v2_r3",
+  "source_release_sha256": "cb08bb59ef933ae20f768d7cae5aee429f661a7b63b2d4ffef5aedb3222a60f7",
+  "splits": {
+    "train": {
+      "episodes": 3042,
+      "windows": 906788
+    },
+    "val": {
+      "episodes": 823,
+      "windows": 260131
+    }
+  },
+  "files": {
+    "label_schema.json": {
+      "size_bytes": 12237,
+      "sha256": "52230cd24b428c61b023f39ab5ddce6d438f02509bd2bf7e7f13d21d19dafa77"
+    },
+    "normalization.json": {
+      "size_bytes": 5303,
+      "sha256": "1e29510a1559fbad9af813b6a9928f617e2e635880eb459863732bf13991a0a5"
+    },
+    "target_statistics.json": {
+      "size_bytes": 6095,
+      "sha256": "f8cebee6329a5e6c0b898c2fb1c6b0ff85f0d914f08b2e924acd352c284389bc"
+    },
+    "taxel_layout.json": {
+      "size_bytes": 3904,
+      "sha256": "32d01d01b168a1c0108ad50f9022badf60ebff13669dc89aa53821d1c090026d"
+    },
+    "thin_index.sqlite": {
+      "size_bytes": 65921024,
+      "sha256": "37d5c50616c9bb41a66914b0933c966f4cdb05092a831da212eddfa82c24e06a"
+    },
+    "thin_train_000.h5": {
+      "size_bytes": 82274393,
+      "sha256": "fe2355889b4c7135a9ccc549d5a580d0f381ed2ecf0a4e279b94681dc30b785b"
+    },
+    "thin_train_001.h5": {
+      "size_bytes": 32795917,
+      "sha256": "5879e815b955db678342e1f9a8b977972d32360f3deaa39a1ce85e0b2e0d8f5c"
+    },
+    "thin_train_delta_000.h5": {
+      "size_bytes": 8005767,
+      "sha256": "12a38ff470eada5fe8ac7bb75ab5863c5097b3a71d441ae75fcc0bbe5b45479b"
+    },
+    "thin_val_000.h5": {
+      "size_bytes": 29260977,
+      "sha256": "03c7d15b1fb58305a955b5fbd3908368a113cb3faf2b33576f07095b06ea814e"
+    },
+    "thin_val_delta_000.h5": {
+      "size_bytes": 4608383,
+      "sha256": "7f21fde876bd8c33d387d50aa8cab69df7e3fbdcbe41de7dd6b5b0ebd3b188b2"
+    }
+  }
+}
