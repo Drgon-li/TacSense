@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tacsense-collection"
+version = "5.0.0rc1"
+description = "Headless MuJoCo tactile collection with the TacSense Sphere-4x array"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["tacsense==5.0.0rc1", "mujoco==3.3.1", "numpy>=1.26,<3", "h5py>=3.11,<4"]
+
+[project.scripts]
+tacsense-collect = "tacsense_collection.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
