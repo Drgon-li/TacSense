@@ -1,14 +1,20 @@
 [build-system]
-requires = ["setuptools>=65", "wheel"]
+requires = ["setuptools>=77.0.3", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "tacsense-collection"
-version = "5.0.0rc1"
+version = "5.0.0"
 description = "Headless MuJoCo tactile collection with the TacSense Sphere-4x array"
 readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
-dependencies = ["tacsense==5.0.0rc1", "mujoco==3.3.1", "numpy>=1.26,<3", "h5py>=3.11,<4"]
+dependencies = ["tacsense==5.0.0", "mujoco==3.3.1", "numpy>=1.26,<3", "h5py>=3.11,<4"]
+
+[project.urls]
+Repository = "https://github.com/Drgon-li/TacSense"
+Paper = "https://drgon-li.github.io/CableVLA/"
 
 [project.scripts]
 tacsense-collect = "tacsense_collection.cli:main"

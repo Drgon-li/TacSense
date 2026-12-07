@@ -1,5 +1,6 @@
 ---
 library_name: pytorch
+license: cc-by-4.0
 tags:
 - robotics
 - tactile
@@ -14,4 +15,4 @@ The four model directories bind encoder weight hashes, the frozen normalizer and
 
 The corrected V4.1 public-validation formal-head binary macro-AUPRC was 0.5773 (CNN-LSTM Small), 0.5984 (CNN-LSTM Large), 0.6184 (Dual Tiny), and 0.6521 (Dual Base). These are formal head scores, not measurements of hardware transfer or deployment success. Published encoder outputs need application-specific readouts for tactile predictions. Real hardware requires verified channel ordering and signal compatibility.
 
-See the code release for installation and usage. Distribution license is pending rights-holder approval.
+The [source repository](https://github.com/Drgon-li/TacSense) includes these weights. See the [encoder guide](../README.md) for installation and usage. The pretrained weights and full original model tensor states are licensed under [CC BY 4.0](LICENSE). Please credit the TacSense contributors, link to the license, and indicate any changes when sharing the weights.

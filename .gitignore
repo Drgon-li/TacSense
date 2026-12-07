@@ -7,7 +7,6 @@ dist/
 *.log
 *.partial
 runs/
-# Hub payloads are staged locally and distributed from their dedicated repos.
+# Full training dataset payloads are distributed through Hugging Face.
 /dataset/data/*.h5
 /dataset/data/*.sqlite
-/main/weights/**/*.safetensors

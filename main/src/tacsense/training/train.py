@@ -130,3 +130,7 @@ def main():
             (args.output / "config.json").write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
     train.close()
     val.close()
+
+
+if __name__ == "__main__":
+    main()

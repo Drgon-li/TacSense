@@ -1,0 +1,15 @@
+TacSense documentation media
+
+tacsense-architecture.png and tacsense-capability-radar.webp show Figures 3
+and 5 from CableVLA. The collection thumbnails are stills from the TacSense
+demonstration videos on the CableVLA project page. The three radar-*-raw.png
+plots visualize TacSense V4.1 validation results from the project.
+
+Credit the CableVLA authors and TacSense contributors. Cite CableVLA:
+Simulation-Privileged Global–Local Representation Learning for Cable Routing
+(arXiv:2609.25606). Project page: https://drgon-li.github.io/CableVLA/
+
+Copyright remains with the respective rights holders. These assets are
+included for display in the TacSense documentation. This notice grants no
+additional reuse rights. The repository code and dataset licenses do not
+apply to these media files.

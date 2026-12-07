@@ -139,3 +139,7 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     print(json.dumps(write_episode(args.output, args.preset, args.seed)))
+
+
+if __name__ == "__main__":
+    main()

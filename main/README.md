@@ -11,36 +11,39 @@ All weights originate from the V4.1 Small Decoder training group. Small and Larg
 
 ## Inference and model construction
 
-From the V5 workspace root:
+From a fresh GitHub checkout, run the bundled example from the repository root:
 
 ```bash
 python -m pip install './main[model,data]'
-tacsense-encode --model tacsense_large --model-dir main/weights/encoders --dataset dataset/data --split val --index 0
+tacsense-encode --model tacsense_small --random-init --seed 42 \
+  --normalizer dataset/data/normalization.json --episode examples/load-release.h5 --anchor 120
 ```
 
 ```python
 import torch
-from tacsense.encoder import build_backbone, create_encoder, load_encoder
+from tacsense.encoder import build_backbone, create_encoder
 
 backbone = build_backbone("cnn_lstm_small")
 fresh = create_encoder("tacsense_small", normalizer_path="dataset/data/normalization.json", seed=42)
-pretrained = load_encoder("tacsense_large", model_dir="main/weights/encoders")
+fresh.eval()
 force_n = torch.zeros(1, 25, 96)
 valid = torch.ones_like(force_n, dtype=torch.bool)
 with torch.inference_mode():
-    token = pretrained(force_n, valid)
+    token = fresh(force_n, valid)
 ```
 
 The wrapper accepts 25 frames sampled at 30 Hz, with 96 normal-force readings in newtons. It applies the bundled per-taxel training normalization. Valid zero force represents a real observation of no contact. Invalid or nonfinite entries are masked. Downstream users should use the observation mask to identify an entirely missing history. The flat taxel index is `column * 12 + row`; see the dataset layout for coordinates and spacing.
 
 ## Train or fine-tune
 
+Download the complete dataset from its [distribution location](../dataset/README.md) before running this command. Replace `tacsense-data/data` with the unpacked data directory.
+
 ```bash
 python -m pip install './main[train]'
-tacsense-train --model cnn_lstm_small --dataset dataset/data --config-dir main/configs --output runs --device cpu --batch-size 4 --epochs 1 --limit-batches 2
+tacsense-train --model cnn_lstm_small --dataset tacsense-data/data --config-dir main/configs --output runs --device cpu --batch-size 4 --epochs 1 --limit-batches 2
 ```
 
-Add `--pretrained main/weights/encoders` to initialize from an existing encoder. The training command uses the masked V4.1 A–D targets and common A–D loss. Its output includes encoder and readout Safetensors. The packaged recipe is an A–D supervised starter. The measured pretrained results come from the V4.1 A–D + E1 + E3 campaign, which used additional auxiliary sampling and optimization.
+To initialize from a bundled encoder, add `--pretrained main/weights/encoders`. The training command uses the masked V4.1 A–D targets and common A–D loss. Its output includes encoder and readout Safetensors. The packaged recipe is an A–D supervised starter. The measured pretrained results come from the V4.1 A–D + E1 + E3 campaign, which used additional auxiliary sampling and optimization.
 
 ## Original models and pretrained weights
 
@@ -50,4 +53,11 @@ Add `--pretrained main/weights/encoders` to initialize from an existing encoder.
 
 [Model card](weights/README.md) documents provenance and scope.
 
-For a Hub distribution, use `snapshot_download(repo_id=<published model ID>, revision=<published revision>, local_dir="tacsense-models")`, then pass `model_dir="tacsense-models/encoders"` to `load_encoder`.
+The GitHub checkout includes all eight Safetensors files. To run pretrained inference from the repository root:
+
+```bash
+tacsense-encode --model tacsense_small --model-dir main/weights/encoders \
+  --episode examples/load-release.h5 --anchor 120
+```
+
+In Python, pass `model_dir="main/weights/encoders"` to `load_encoder`. Use the matching Git revision for the source and weights.
