@@ -1,0 +1,610 @@
+{
+  "registry": "complete_v4_level_a_d_v2_2",
+  "tasks": [
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "A",
+      "name": "contact_state",
+      "offset": 0,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "sensor_total_normal_force_n",
+      "offset": 1,
+      "unit": "N",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "sensor_total_normal_force_rate_n_s",
+      "offset": 2,
+      "unit": "N/s",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "peak_taxel_force_n",
+      "offset": 3,
+      "unit": "N",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 2,
+      "kind": "vector",
+      "level": "A",
+      "name": "cop_xy_m",
+      "offset": 4,
+      "unit": "m",
+      "width": 2
+    },
+    {
+      "categories": [],
+      "head_width": 2,
+      "kind": "vector",
+      "level": "A",
+      "name": "cop_velocity_xy_m_s",
+      "offset": 6,
+      "unit": "m/s",
+      "width": 2
+    },
+    {
+      "categories": [],
+      "head_width": 2,
+      "kind": "vector",
+      "level": "A",
+      "name": "cop_acceleration_xy_m_s2",
+      "offset": 8,
+      "unit": "m/s^2",
+      "width": 2
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "active_taxel_count",
+      "offset": 10,
+      "unit": "count",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "active_sphere_count",
+      "offset": 11,
+      "unit": "count",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "hard_support_area_m2",
+      "offset": 12,
+      "unit": "m^2",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "soft_effective_support_area_m2",
+      "offset": 13,
+      "unit": "m^2",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "patch_radius_m",
+      "offset": 14,
+      "unit": "m",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "patch_eccentricity",
+      "offset": 15,
+      "unit": "ratio",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "patch_orientation_sin2theta",
+      "offset": 16,
+      "unit": "unitless",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "patch_orientation_cos2theta",
+      "offset": 17,
+      "unit": "unitless",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "support_extent_x_m",
+      "offset": 18,
+      "unit": "m",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "support_extent_y_m",
+      "offset": 19,
+      "unit": "m",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "force_map_entropy",
+      "offset": 20,
+      "unit": "nats",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "tactile_delta_energy_n2",
+      "offset": 21,
+      "unit": "N^2",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "A",
+      "name": "temporal_force_variance_n2",
+      "offset": 22,
+      "unit": "N^2",
+      "width": 1
+    },
+    {
+      "categories": [
+        "loading",
+        "holding",
+        "unloading"
+      ],
+      "head_width": 3,
+      "kind": "categorical",
+      "level": "B",
+      "name": "force_phase",
+      "offset": 23,
+      "unit": "unitless",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "B",
+      "name": "contact_onset_flag",
+      "offset": 24,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "B",
+      "name": "contact_release_flag",
+      "offset": 25,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "B",
+      "name": "contact_loss_flag",
+      "offset": 26,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "B",
+      "name": "recontact_flag",
+      "offset": 27,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "B",
+      "name": "recovery_flag",
+      "offset": 28,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [
+        "static",
+        "translation",
+        "rotation",
+        "translation_rotation"
+      ],
+      "head_width": 4,
+      "kind": "categorical",
+      "level": "C",
+      "name": "motion_state",
+      "offset": 29,
+      "unit": "unitless",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 2,
+      "kind": "vector",
+      "level": "C",
+      "name": "patch_translation_xy_m",
+      "offset": 30,
+      "unit": "m",
+      "width": 2
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "C",
+      "name": "orientation_rate_rad_s",
+      "offset": 32,
+      "unit": "rad/s",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 2,
+      "kind": "vector",
+      "level": "C",
+      "name": "area_rate_m2_s",
+      "offset": 33,
+      "unit": "m^2/s",
+      "width": 2
+    },
+    {
+      "categories": [
+        "expansion",
+        "contraction",
+        "elongation",
+        "reorientation"
+      ],
+      "head_width": 4,
+      "kind": "multilabel",
+      "level": "C",
+      "name": "shape_change",
+      "offset": 35,
+      "unit": "unitless",
+      "width": 4
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "impact_flag",
+      "offset": 39,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "slip_onset_flag",
+      "offset": 40,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "slip_stop_flag",
+      "offset": 41,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "rotational_slip_flag",
+      "offset": 42,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "rolling_flag",
+      "offset": 43,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "rolling_to_slide_flag",
+      "offset": 44,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "multi_patch_flag",
+      "offset": 45,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "patch_split_flag",
+      "offset": 46,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "patch_merge_flag",
+      "offset": 47,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "D",
+      "name": "patch_count",
+      "offset": 48,
+      "unit": "count",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "stability_flag",
+      "offset": 49,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 2,
+      "kind": "vector",
+      "level": "D",
+      "name": "slip_velocity_xy_m_s",
+      "offset": 50,
+      "unit": "m/s",
+      "width": 2
+    },
+    {
+      "categories": [],
+      "head_width": 2,
+      "kind": "vector",
+      "level": "D",
+      "name": "slip_displacement_xy_m",
+      "offset": 52,
+      "unit": "m",
+      "width": 2
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "D",
+      "name": "rotational_slip_rate_rad_s",
+      "offset": 54,
+      "unit": "rad/s",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "D",
+      "name": "rotational_slip_angle_rad",
+      "offset": 55,
+      "unit": "rad",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "future_slip_risk_h5",
+      "offset": 56,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "future_slip_risk_h10",
+      "offset": 57,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "future_slip_risk_h25",
+      "offset": 58,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "D",
+      "name": "time_to_slip_s",
+      "offset": 59,
+      "unit": "s",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "future_contact_loss_risk_h5",
+      "offset": 60,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "future_contact_loss_risk_h10",
+      "offset": 61,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "future_contact_loss_risk_h25",
+      "offset": 62,
+      "unit": "flag",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "D",
+      "name": "time_to_contact_loss_s",
+      "offset": 63,
+      "unit": "s",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "D",
+      "name": "time_to_recontact_s",
+      "offset": 64,
+      "unit": "s",
+      "width": 1
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "regression",
+      "level": "D",
+      "name": "time_to_recovery_s",
+      "offset": 65,
+      "unit": "s",
+      "width": 1
+    },
+    {
+      "categories": [
+        "slip",
+        "contact_loss",
+        "recontact",
+        "recovery"
+      ],
+      "head_width": 4,
+      "kind": "vector",
+      "level": "D",
+      "name": "time_to_event_s",
+      "offset": 66,
+      "unit": "s",
+      "width": 4
+    },
+    {
+      "categories": [],
+      "head_width": 1,
+      "kind": "binary",
+      "level": "D",
+      "name": "stable_load_transfer_flag",
+      "offset": 70,
+      "unit": "flag",
+      "width": 1
+    }
+  ],
+  "disabled_training_tasks": [
+    "friction_regime",
+    "friction_usage",
+    "incipient_slip_flag"
+  ],
+  "semantic_task_count": 57
+}
