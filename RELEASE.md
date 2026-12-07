@@ -5,10 +5,10 @@ TacSense V5.0.0 contains four tactile encoder architectures and their training a
 | Asset | Distribution | Availability |
 |---|---|---|
 | Python packages, examples, documentation and tests | [Drgon-li/TacSense](https://github.com/Drgon-li/TacSense) | Source release |
-| HDF5 shards, SQLite index, schemas, statistics and Parquet preview | [flyingTeng/TacSense_Dataset](https://huggingface.co/datasets/flyingTeng/TacSense_Dataset) | Prepared for upload |
+| HDF5 shards, SQLite index, schemas, statistics and Parquet preview | [flyingTeng/TacSense_Dataset](https://huggingface.co/datasets/flyingTeng/TacSense_Dataset/tree/5a7c79d4c4f5e7a5829f0145942a5964fe0e9a6d) | Published at `5a7c79d4c4f5e7a5829f0145942a5964fe0e9a6d` |
 | Encoder bundles and complete archived model tensor states | [Drgon-li/TacSense](https://github.com/Drgon-li/TacSense), `main/weights/` | Included in the source checkout |
 
-The Git source tree includes schemas, configuration, checksum manifests, the bundled demo and eight Safetensors files. The full HDF5 and SQLite dataset ships separately through Hugging Face. The dataset card will pin the Hub revision after the upload is verified.
+The Git source tree includes schemas, configuration, checksum manifests, the bundled demo and eight Safetensors files. The full HDF5 and SQLite dataset ships separately through Hugging Face. The dataset card includes a download command pinned to the release snapshot.
 
 The `main` branch contains the integrated source tree and training entry point. The `dataset` and `collection` branches expose their respective sections at the branch root.
 
